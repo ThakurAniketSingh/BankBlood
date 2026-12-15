@@ -56,7 +56,7 @@ flowchart LR
 ## 🛠️ Tech Stack
 
 - **Backend**: PHP (MySQLi)
-- **Database**: MySQL / MariaDB (`sql/if0_39123696_blood_donation.sql`)
+- **Database**: MySQL / MariaDB (`sql/blood_donation.sql`)
 - **Frontend**: HTML5, CSS3 (Custom Midnight/Crimson Dark Theme with `Rajdhani` & `Nunito` fonts), Bootstrap 4.5, jQuery, Font Awesome 5
 
 ---
@@ -66,7 +66,7 @@ flowchart LR
 ```text
 BankBlood/
 ├── sql/
-│   └── if0_39123696_blood_donation.sql  # Complete MySQL schema & sample data (7 tables)
+│   └── blood_donation.sql               # Complete MySQL schema & sample data (7 tables)
 ├── image/                               # Banner, home & blood-info images
 ├── bbadmin/                             # 🛡️ Admin Panel
 │   ├── auth.php                         # Session & 1-hour timeout guard
@@ -93,7 +93,7 @@ BankBlood/
 
 ---
 
-## 🗄️ Database Schema (`sql/if0_39123696_blood_donation.sql`)
+## 🗄️ Database Schema (`sql/blood_donation.sql`)
 
 Both the Public Portal and Admin Panel share one MySQL database with **7 tables**:
 
@@ -122,7 +122,7 @@ git clone https://github.com/ThakurAniketSingh/BankBlood.git
 ### Step 3: Import the Database
 1. Open **phpMyAdmin** at `http://localhost/phpmyadmin`.
 2. Create a new database named `blood_donation`.
-3. Select the `blood_donation` database -> **Import** -> choose `sql/if0_39123696_blood_donation.sql` -> click **Go**.
+3. Select the `blood_donation` database -> **Import** -> choose `sql/blood_donation.sql` -> click **Go**.
 
 ### Step 4: Configure Database Credentials (`env.php`)
 Copy `env.example.php` to `env.php` in the project root:
@@ -140,7 +140,7 @@ return [
 - **Public Portal**: `http://localhost/BankBlood/`
 - **Admin Panel**: `http://localhost/BankBlood/bbadmin/`
 
-> **Default Admin Login (from SQL dump):** Username `admin` / Password `1919` — change it immediately from **Admin → Change Password** after logging in.
+> **Default Admin Login (from SQL dump):** Username `admin` / Password `admin` — change it immediately from **Admin → Change Password** after logging in.
 
 ---
 

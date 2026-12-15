@@ -19,7 +19,7 @@ SET time_zone = "+00:00";
 /*!40101 SET NAMES utf8mb4 */;
 
 --
--- Database: `if0_39123696_blood_donation`
+-- Database: `blood_donation`
 --
 
 -- --------------------------------------------------------
@@ -40,7 +40,7 @@ CREATE TABLE `admin_info` (
 --
 
 INSERT INTO `admin_info` (`admin_id`, `admin_name`, `admin_username`, `admin_password`) VALUES
-(1, 'Admin', 'admin', '1919');
+(1, 'Admin', 'admin', 'admin');
 
 -- --------------------------------------------------------
 
