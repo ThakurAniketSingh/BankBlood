@@ -8,7 +8,7 @@
 
 ```mermaid
 flowchart LR
-    DB[(Shared MySQL Database\nif0_39123696_blood_donation.sql)]
+    DB[(Shared MySQL Database\nblood_donation.sql)]
     U["🩸 Public Portal\n(Root /)\nSearch Donors by Blood Group & City,\nRegister as Donor & Contact Support"]
     A["🛡️ Admin Panel\n(bbadmin/)\nManage Donors, Moderate User Queries,\nUpdate Contact Info & Password"]
 
